@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sivalakshmi — Engineering Portfolio (Draft)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+    .role { color: var(--accent); font-weight: 600; margin-bottom: 0.75rem; }
+    .notice {
+      margin-top: 0.9rem;
+      font-size: 0.85rem;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 8px;
+      padding: 0.6rem 0.85rem;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.1rem; }
+    .btn {
+      color: var(--bg);
+      background: var(--accent);
+      text-decoration: none;
+      padding: 0.45rem 0.9rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    section { margin-bottom: 1.5rem; }
+    h2 { font-size: 1.25rem; margin-bottom: 0.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: 0.1rem 0.55rem;
+      margin-bottom: 0.5rem;
+    }
+    ul { padding-left: 1.2rem; color: var(--muted); }
+    li { margin-bottom: 0.45rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Sivalakshmi</h1>
+      <div class="role">B.E. Student • KPRIET • STRIDE Programme (Sem I)</div>
+      <p>Building practical embedded, software, and AI prototypes with documented GitHub repositories and verified credentials.</p>
+      <div class="notice">
+        <strong>Draft template:</strong> Sample entries below are placeholders. Replace every <code>YOUR_GITHUB_USERNAME</code>, resume file, and verification link with your real records before submitting.
+      </div>
+      <div class="links">
+        <a class="btn" href="resume.pdf" target="_blank">Resume (PDF)</a>
+        <a class="btn secondary" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">GitHub</a>
+        <a class="btn secondary" href="https://www.linkedin.com/in/YOUR_LINKEDIN" target="_blank">LinkedIn</a>
+        <a class="btn secondary" href="mailto:your.email@example.com">Email</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Innovation Projects (TRL Tracked)</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="badge">Sample • TRL-3 / Lab Validated</span>
+          <h3>Smart Campus Energy Monitor</h3>
+          <p>ESP32 + INA219 current-sensing node logging feeder loads over MQTT with a local CSV calibration script.</p>
+          <p style="margin-top:0.5rem;">
+            <a href="https://github.com/YOUR_GITHUB_USERNAME/energy-monitor" target="_blank">GitHub Repo</a> •
+            <a href="#">Test Log</a>
+          </p>
+        </article>
+        <article class="card">
+          <span class="badge">Sample • TRL-2 / Prototype</span>
+          <h3>Campus Lost &amp; Found Web Portal</h3>
+          <p>Responsive intake board with category filters, image upload rules, and claim-status tracking for hostel blocks.</p>
+          <p style="margin-top:0.5rem;">
+            <a href="https://github.com/YOUR_GITHUB_USERNAME/lost-found" target="_blank">GitHub Repo</a> •
+            <a href="#">Live Demo</a>
+          </p>
+        </article>
+        <article class="card">
+          <span class="badge">Sample • TRL-1 / Concept</span>
+          <h3>Offline PCB Fault Checklist Assistant</h3>
+          <p>Retrieval-backed diagnostic guide indexing lab datasheets to narrow continuity and rail-short checks.</p>
+          <p style="margin-top:0.5rem;">
+            <a href="https://github.com/YOUR_GITHUB_USERNAME/pcb-checklist" target="_blank">GitHub Repo</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Certifications &amp; Workshops</h2>
+      <ul>
+        <li><strong>Sample — CS50x (HarvardX):</strong> Algorithms, C/Python fundamentals, and web basics — add verification URL.</li>
+        <li><strong>Sample — NPTEL / Swayam (12-week):</strong> Digital Circuits or Programming in Python — add score &amp; certificate URL.</li>
+        <li><strong>Sample — Git &amp; Linux Lab Workshop:</strong> Branching workflows, SSH keys, and CI lint checks applied to repo commits.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Competitions, CIIED &amp; Activities</h2>
+      <ul>
+        <li><strong>Sample — Intra-College Hackathon:</strong> Built a 24-hour prototype pitch deck and working demo with a 3-student team.</li>
+        <li><strong>Sample — CIIED Ideation Note:</strong> Drafted problem-solution canvas and BOM estimate for campus safety alerts.</li>
+        <li><strong>Sample — Technical Club / NSS:</strong> Coordinated lab orientation slides and peer debugging sessions.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
